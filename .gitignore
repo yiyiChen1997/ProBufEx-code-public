@@ -1,0 +1,21 @@
+# Manuscript and reviewer-response files
+*.docx
+reviewer_comment_*.md
+
+# Large data/model artifacts
+data/
+reranker_models/
+
+# Local Codex/session metadata
+.agents/
+.codex/
+
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
